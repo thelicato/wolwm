@@ -9,6 +9,8 @@ requires-python = ">=3.11"
 dependencies = [
     "typer==0.24.2",
     "fastapi==0.143.0",
+    # Keep wheel installs on a patched FastAPI dependency (CVE-2026-126360).
+    "opentelemetry-api>=1.45.2",
     "starlette==1.7.0",
     "uvicorn==0.54.0",
     "structlog==25.5.0",
@@ -33,5 +35,5 @@ where = ["."]
 include = ["wolwm*"]
 
 [build-system]
-requires = ["setuptools==83.0.0", "wheel==0.47.0"]
+requires = ["setuptools==84.1.0", "wheel==0.47.0"]
 build-backend = "setuptools.build_meta"
